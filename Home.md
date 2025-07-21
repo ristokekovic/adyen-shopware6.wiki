@@ -213,16 +213,53 @@ _If you have more than one Shopware shop, you need to set up these configuration
 | HMAC Key for test | The HMAC key that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | No |
 | HMAC Key for live | The HMAC key that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | Yes |
 
+## Step 6: Add payment methods
 
+1. Log in to your Shopware back end and go to **Storefront**.
+2. Under **Payment and shipping**, add payment methods to show on the checkout page.
+3. Select **Save**.
+4. [Add the payment methods in your Customer Area](https://docs.adyen.com/plugins/shopware-6/supported-payment-methods#add-payment-methods-to-your-account).
+5. Some [payment methods](https://docs.adyen.com/payment-methods) have additional setup instructions which you can find on the payment method page in our documentation. For example, for Apple Pay, you must [use Adyen's Apple Pay certificate](https://docs.adyen.com/payment-methods/apple-pay/web-component?tab=adyen-certificate-live_1).
 
+# Stored payment methods
 
+The plugin allows you to securely store shopper's payment details giving your returning shoppers a faster checkout experience. To enable or disable this functionality:
 
+1. Log in to your Shopware back end and go to **Storefront**.
+1. Under **Payment and shipping**, add or remove the **Stored Payment Methods | Adyen Payment** payment method.
+1. Select **Save**.
 
+# Updating payment method logos
 
+By default, the Shopware 6 plugin automatically keeps the logos for all your payment methods up to date.
 
+To turn off automatic logo updating, in the Shopware 6 configuration file `platform/src/Core/Framework/Resources/config/packages/shopware.yaml`, set `shopware.media.enable_url_upload_feature` to **false**.
 
+To manually update the logos, go to your Shopware 6 project root directory and run:
 
+```
+bin/console adyen:fetch-logos
+```
 
+# Donations
 
+With our [Giving](https://docs.adyen.com/online-payments/donations) feature, you can give shoppers the option to donate to a nonprofit after they have placed an order. Make sure that the [nonprofit is onboarded](https://docs.adyen.com/online-payments/donations#choosing-a-nonprofit) at Adyen before you configure this feature.
 
+To configure donations using Giving:
 
+1. In your Shopware environment, go to **Extensions > My Extensions**.
+2. In the **Adyen Payments**, click **Configure**.
+3. In your plugin configuration panel, scroll down to **Adyen Giving**. Fill out the following fields:
+
+| Field | Description |
+| -------- | ------- |
+| Enabled | Select **Yes** to enable Giving. |
+| Charity merchant account | Adyen merchant account name for the charity. |
+| Charity name | Name of the charity shown on the Adyen Giving component. |
+| Charity website | Link to the charity website. |
+| Donation amounts | Suggested amounts that the shopper can donate using the order currency, separated by commas. The minimum amount is the equivalence of EUR 1 in your selected currency. |
+| Charity logo | Logo shown on the Adyen Giving component. |
+| Background image | Background image of the Adyen Giving component. |
+
+4. In the [Customer Area](https://ca-test.adyen.com/), go to **Developers > *Additional data**
+5. In the **Card** section, select **Variant**.
