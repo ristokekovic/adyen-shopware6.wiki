@@ -90,29 +90,137 @@ You have the following options for installing the plugin:
 ### Option 1: Download from the Shopware Store
 To use this option, you need to have a valid [Shopware Account](https://account.shopware.com/front), and a URL with a verified Shopware instance.
 
-1. Purchase the plugin (for 0.00 EUR) from the [Shopware Store](https://store.shopware.com/).
+1. Purchase the plugin (for **0.00** EUR) from the [Shopware Store](https://store.shopware.com/).
 2. Log in to your Shopware back end.
-3. Go to Settings > System > Plugins > Licenses.
-4. Find the Adyen plugin, and select Download.
-5. Go to Settings > System > Plugins.
-6. Find the Adyen Payment plugin, and select the action button (...) > Install.
+3. Go to **Settings > System > Plugins > Licenses**.
+4. Find the Adyen plugin, and select **Download**.
+5. Go to **Settings > System > Plugins**.
+6. Find the **Adyen Payment** plugin, and select the action button (...) > **Install**.
 This adds all supported payment methods to your Shopware instance.
-7. Turn on the Activate toggle.
-8. The plugin is now ready to be configured.
+7. Turn on the **Activate** toggle.
+
+The plugin is now ready to be configured.
 
 ### Option 2: Install with Composer
 Adyen's plugin for Shopware 6 is open-source and available on [GitHub](https://github.com/Adyen/adyen-shopware6/tree/master). The GitHub repository is connected to Packagist, so you can include it in your project through [Composer](https://getcomposer.org/):
 
-1. In your command-line tool, go to the root of your Shopware 6 application and run composer require adyen/adyen-shopware6.
-2. In your Shopware back end, go to Settings > System > Plugins.
-3. Find the Adyen Payment plugin, and turn on the Activate toggle.
+1. In your command-line tool, go to the root of your Shopware 6 application and run `composer require adyen/adyen-shopware6`.
+2. In your Shopware back end, go to **Settings > System > Plugins**.
+3. Find the **Adyen Payment** plugin, and turn on the **Activate** toggle.
+
 The plugin is now ready to be configured.
 
 ### Option 3: Download from GitHub
 1. Clone the [adyen-shopware6 GitHub repository](https://github.com/Adyen/adyen-shopware6/tree/master).
-2. Go to the downloaded folder, and run composer install --no-dev.
-3. Copy the entire adyen-shopware6 folder into the custom/plugins folder in the root of your Shopware 6 application.
-4. Rename the adyen-shopware6 folder to AdyenPayment, so you now have: custom/plugins/AdyenPayment.
-5. In your Shopware back end, go to Settings > System > Plugins.
-6. Find the Adyen Payment plugin, and turn on the Activate toggle.
+2. Go to the downloaded folder, and run `composer install --no-dev`.
+3. Copy the entire `adyen-shopware6` folder into the **custom/plugins** folder in the root of your Shopware 6 application.
+4. Rename the `adyen-shopware6` folder to `AdyenPayment`, so you now have: `custom/plugins/AdyenPayment`.
+5. In your Shopware back end, go to **Settings > System > Plugins**.
+6. Find the **Adyen Payment** plugin, and turn on the **Activate** toggle.
+
 The plugin is now ready to be configured.
+
+## Step 2: Generate an API key
+
+To authenticate API requests from Shopware, you need to provide an API key. You will need to enter the API key when setting up the Shopware back end in [Step 5](https://docs.adyen.com/plugins/shopware-6/?tab=github_2_3#set-up-shopware).
+
+To generate an API key:
+
+1. Log in to your [Customer Area](https://ca-test.adyen.com/).
+2. Go to **Developers > API credentials**, and select the API credential username for your integration, for example** ws@Company.[YourCompanyAccount]**.
+3. Under **Server settings > Authentication** select the **API key** tab.
+4. Select **Generate API key**.
+5. Select the copy icon and store your API key securely in your system.
+6. Select **Save changes**.
+
+Make sure that your API credential has the following [permissions](https://docs.adyen.com/development-resources/api-credentials#api-permissions):
+
+* API Clientside Encryption Payments role
+* Checkout webservice role
+
+## Step 3: Generate a client key
+
+The plugin needs the client key to show the input fields for card details.
+
+The client key is linked to one or more allowed origins — the domains from which we expect to get your client-side requests. For example, if you are collecting shopper's payment information at: https://example.org/checkout, you would need to link the domain https://example.org as an allowed origin to your client key.
+
+To generate a client key:
+
+1. Log in to your [Customer Area](https://ca-test.adyen.com/).
+2. Go to **Developers > API credentials**, and select the credential username for your integration, for example **ws@Company.[YourCompanyAccount]**.
+3. Under **Client settings > Authentication** select the **Client key** tab.
+4. Select **Generate client key**.
+5. Select the copy icon  and store your client key securely in your system.
+6. Under **Add allowed origins**, enter your [domains](https://docs.adyen.com/development-resources/client-side-authentication#allowed-origins) and select **Add**.
+7. Select **Save changes**.
+You now have a client key for your test environment. To get a client key for your live environment, follow the same steps in your [live Customer Area](https://ca-live.adyen.com/).
+
+You will need to copy the test and live client keys and add them in the Shopware back end as described in [Step 5](https://docs.adyen.com/plugins/shopware-6/?tab=github_2_3#set-up-shopware).
+
+## Step 4: Set up webhooks
+
+Adyen uses webhooks to inform your Shopware platform of payment status changes. For more information, refer to [Webhooks](https://docs.adyen.com/development-resources/webhooks). 
+
+To set up webhooks:
+
+1. In your [Customer Area](https://ca-test.adyen.com/), go to **Developers >  Webhooks**.
+2. Select **Webhook**.
+3. From the list of webhooks, next to **Standard webhook**, select **Add**.
+4. Under **General**, configure the following:
+
+| Setting  | Description |
+| -------- | ------- |
+| Enabled  | Select the toggle to enable or disable the webhook. |
+| Version | The webhook version. |
+| Description | Your description of the webhook. |
+| Merchant accounts | You can apply the webhook to all merchant accounts for a company account, include only specific merchant accounts, or exclude specific merchant accounts for your company account. |
+
+5. Under **Server configuration**, configure the following:
+
+| Setting  | Description |
+| -------- | ------- |
+| URL | Your website URL followed by **/adyen/notification**. |
+| Method | **JSON** |
+
+6. Under Security, configure the following:
+
+| Setting  | Description |
+| -------- | ------- |
+| Basic authentication | Enter your server's username and password. You need to enter these credentials when you [set up the Shopware back end](https://docs.adyen.com/plugins/shopware-6/?tab=github_2_3#set-up-shopware) later. |
+| HMAC Key | [ Generate the HMAC Key](https://docs.adyen.com/development-resources/webhooks/verify-hmac-signatures#enable-hmac-signatures), copy it, and store it securely in your system. You need to enter HMAC key when you [set up the Shopware back end](https://docs.adyen.com/plugins/shopware-6/?tab=github_2_3#set-up-shopware) later. |
+
+7. Select **Save configuration**.
+
+## Step 5: Configure the plugin
+
+1. Log in to the Shopware back end and go to **Settings > System > Plugins**.
+2. Find the **Adyen Payment** plugin, and select the action button (...) > **Config**.
+3. Fill out the following fields:
+
+_If you have more than one Shopware shop, you need to set up these configurations for each shop._
+
+| Field | Notes | Required field |
+| -------- | ------- | ------- |
+| Merchant account | Name of your Adyen [merchant account](https://docs.adyen.com/account/account-structure) for which the payments will be processed. | Yes |
+| API Key for test | Your [API key](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#set-up-api-key) from Adyen [test Customer Area](https://ca-test.adyen.com/). In the live environment, you can enter a dummy value here. | Yes |
+| API Key for live | Your [API key](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#set-up-api-key) from Adyen [live Customer Area](https://ca-live.adyen.com/). In the test environment, you can enter a dummy value here. | Yes |
+| Client Key for test | Your [client key](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#generate-a-client-key) from your Adyen [test Customer Area](https://ca-test.adyen.com/). | No |
+| Client Key for live | Your [client key](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#generate-a-client-key) from your Adyen [live Customer Area](https://ca-live.adyen.com/). | Yes |
+| Environment | Select whether you want to enable live (production) mode or keep using test mode. | Yes |
+| Live endpoint URL prefix | The prefix for your live URL. Get it from your Adyen [live Customer Area](https://ca-live.adyen.com/) **> Developers > API URLs > Prefix**. _This field is only required for live (production) mode._ | No |
+| Username for standard notifications | The username for basic authentication that you generated in [Step 4](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#set-up-webhooks). | No |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
