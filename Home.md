@@ -208,8 +208,10 @@ _If you have more than one Shopware shop, you need to set up these configuration
 | Client Key for live | Your [client key](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#generate-a-client-key) from your Adyen [live Customer Area](https://ca-live.adyen.com/). | Yes |
 | Environment | Select whether you want to enable live (production) mode or keep using test mode. | Yes |
 | Live endpoint URL prefix | The prefix for your live URL. Get it from your Adyen [live Customer Area](https://ca-live.adyen.com/) **> Developers > API URLs > Prefix**. _This field is only required for live (production) mode._ | No |
-| Username for standard notifications | The username for basic authentication that you generated in [Step 4](https://docs.adyen.com/plugins/shopware-6/?tab=shopware_store_0_1#set-up-webhooks). | No |
-
+| Username for standard notifications | The username for basic authentication that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | No |
+| Password for standard notifications | The password for basic authentication that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | No |
+| HMAC Key for test | The HMAC key that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | No |
+| HMAC Key for live | The HMAC key that you generated in [Step 4](https://github.com/ristokekovic/adyen-shopware6/wiki#step-4-set-up-webhooks). | Yes |
 
 
 
