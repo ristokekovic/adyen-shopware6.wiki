@@ -83,9 +83,9 @@ Merchants can change the channel using the scope selector at the top of the inte
 
 You have the following options for installing the plugin:
 
-* [Download from the Shopware Store](github.com/ristokekovic/adyen-shopware6/wiki/Home#option-1-download-from-the-shopware-store): This is the easiest option if you have a [Shopware Account](https://account.shopware.com/front).
-* [Install with Composer](https://github.com/ristokekovic/adyen-shopware6/wiki/Home/#option-2-install-with-composer): This is the easiest option if you are working on your local environment.
-* [Download from GitHub](https://github.com/ristokekovic/adyen-shopware6/wiki/Home/t#option-3-download-from-github): More advanced option for developers, but makes it easier to install updates to the plugin that we do between releases..
+* [Download from the Shopware Store](https://github.com/ristokekovic/adyen-shopware6/wiki#option-1-download-from-the-shopware-store): This is the easiest option if you have a [Shopware Account](https://account.shopware.com/front).
+* [Install with Composer](https://github.com/ristokekovic/adyen-shopware6/wiki#option-2-install-with-composer): This is the easiest option if you are working on your local environment.
+* [Download from GitHub](https://github.com/ristokekovic/adyen-shopware6/wiki#option-3-download-from-github): More advanced option for developers, but makes it easier to install updates to the plugin that we do between releases..
 
 ### Option 1: Download from the Shopware Store
 To use this option, you need to have a valid [Shopware Account](https://account.shopware.com/front), and a URL with a verified Shopware instance.
