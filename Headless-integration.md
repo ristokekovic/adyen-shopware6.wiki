@@ -121,7 +121,7 @@ const paypal = checkout.create('paypal').mount('#paypal-component-container')
 ```
 
 ### Saving the shopper's payment details
-The shopper's payment details are collected by the Drop-in and Component in a STATE_DATA object that you send in [Step 4 when you make a payment](https://docs.adyen.com/plugins/shopware-6/headless-integration/?tab=web_drop-in_0_1#make-payment).
+The shopper's payment details are collected by the Drop-in and Component in a STATE_DATA object that you send in [Step 4 when you make a payment](https://github.com/ristokekovic/adyen-shopware6/wiki/Headless-integration#step-4-make-payment).
 
 # Step 3: Create order
 
