@@ -7,7 +7,7 @@ The integration effort involved in upgrading depends on whether you have made an
 There are different steps to follow for:
 
 * [Default integration](https://github.com/ristokekovic/adyen-shopware6/wiki/Upgrade-the-plugin#default-integration)
-* [Customized Integration](https://docs.adyen.com/plugins/shopware-6/upgrade/#customized-integration)
+* [Customized Integration](https://github.com/ristokekovic/adyen-shopware6/wiki/Upgrade-the-plugin#customized-integration)
 
 # Default Integration
 
