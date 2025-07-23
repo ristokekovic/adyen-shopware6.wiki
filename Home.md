@@ -24,67 +24,6 @@ We provide three levels of support for major versions of the plugin:
 
 > When the level 3 support period has ended, security updates will no longer be provided and Adyen support ends. You should [upgrade to a later version](https://docs.adyen.com/plugins/shopware-6/upgrade) or consider the plugin your own custom integration.
 
-# Supported payment methods
-
-## Credit and debit cards
-
-- [Credit/debit cards](https://docs.adyen.com/payment-methods/cards)
-
-
-## Buy Now Pay Later
-
-- [Oney (3x, 4x, 6x, 10x, 12x)](https://docs.adyen.com/payment-methods/oney)
-- [Clearpay](https://docs.adyen.com/payment-methods/clearpay)
-- [Klarna Pay Later](https://docs.adyen.com/payment-methods/klarna)
-- [Klarna Pay over time](https://docs.adyen.com/payment-methods/klarna)
-- [Ratepay](https://docs.adyen.com/payment-methods/ratepay)
-
-## Cash and ATM payment methods
-
-- [Multibanco](https://docs.adyen.com/payment-methods/multibanco)
-
-
-## Direct Debit
-
-- [SEPA Direct Debit](https://docs.adyen.com/payment-methods/sepa-direct-debit)
-
-## Online payments
-
-- [Blik](https://docs.adyen.com/payment-methods/blik)
-- [EPS](https://docs.adyen.com/payment-methods/eps)
-- [giropay](https://docs.adyen.com/payment-methods/giropay)
-- [iDEAL](https://docs.adyen.com/payment-methods/ideal)
-- [Klarna Pay now](https://docs.adyen.com/payment-methods/klarna)
-- [MB WAY](https://docs.adyen.com/payment-methods/mb-way)
-- [MobilePay](https://docs.adyen.com/payment-methods/mobilepay)
-- [Online banking Finland](https://docs.adyen.com/payment-methods/finland-online-banking)
-- [Online banking Poland](https://docs.adyen.com/payment-methods/online-banking-poland)
-- [Klarna Debit Risk](https://docs.adyen.com/payment-methods/klarna)
-- [Trustly](https://docs.adyen.com/payment-methods/trustly)
-
-
-## Wallets
-
-- [Apple Pay](https://docs.adyen.com/payment-methods/apple-pay)
-- [Amazon Pay](https://docs.adyen.com/payment-methods/amazon-pay)
-- [Alipay](https://docs.adyen.com/payment-methods/alipay)
-- [Bancontact](https://docs.adyen.com/payment-methods/bancontact)
-- [Google Pay](https://docs.adyen.com/payment-methods/google-pay)
-- [PayPal](https://docs.adyen.com/payment-methods/paypal)
-- [Swish](https://docs.adyen.com/payment-methods/swish)
-- [Vipps](https://docs.adyen.com/payment-methods/vipps)
-- [WeChat Pay](https://docs.adyen.com/payment-methods/wechat-pay)
-
-## Prepaid and gift cards
-
-- [Generic gift cards](https://docs.adyen.com/payment-methods/gift-cards)
-- [PaySafeCard](https://docs.adyen.com/payment-methods/paysafecard)
-
-
-## Mobile
-
-- [TWINT](https://docs.adyen.com/payment-methods/twint)
-
 # Multistore support
 
 Merchants can have more sales channels for one shop in Shopware 6, and the integration supports multiple channels in Shopware 6.
