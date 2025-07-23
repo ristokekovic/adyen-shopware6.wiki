@@ -4,6 +4,26 @@
 
 Adyen Shopware 6 integration supports Shopware v6.3.1.1 or later, using PHP 7.0 or later.
 
+We may be unable to provide support if you are not using the default Shopware checkout. We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
+
+* Keep track of the custom code added to your integration.
+* Create an issue on [GitHub](https://github.com/Adyen/adyen-shopware6/issues) if you want to suggest a new feature for the plugin.
+
+## Support levels
+We provide three levels of support for major versions of the plugin:
+
+* **Level 1**: Full support.
+* **Level 2**: High priority bug fixes and security updates.
+* **Level 3**: Security updates only.
+
+| Major version | Release date | Level 1 support until | Level 2 support until | Level 3 support until |
+| -------- | ------- | ------- | ------- | ------- |
+| **V2** | March 2021 | March 2022 | October 2022 | March 2023 |
+| **V3** | June 2021 | Schedule not yet available | | |
+| **V$** | In development | 12 months after release | 18 months after release | 24 months after release |
+
+> When the level 3 support period has ended, security updates will no longer be provided and Adyen support ends. You should [upgrade to a later version](https://docs.adyen.com/plugins/shopware-6/upgrade) or consider the plugin your own custom integration.
+
 # Supported payment methods
 
 ## Credit and debit cards
@@ -76,6 +96,13 @@ The configuration is applied to the “All Sales Channels“ by default.
 Merchants can change the channel using the scope selector at the top of the integration configuration page.
 
 ![screenshot of the store switcher](https://i.imgur.com/GXsUTRH.png)
+
+# Requirements
+
+Before you begin to integrate, make sure you have followed the [Get started with Adyen guide](https://docs.adyen.com/get-started-with-adyen) to:
+
+* Get an overview of the steps needed to accept live payments.
+* Create your test account.
 
 # Installation and setup
 
