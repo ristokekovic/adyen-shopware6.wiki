@@ -4,6 +4,10 @@
 
 Adyen Shopware 6 integration supports Shopware v6.3.1.1 or later, using PHP 7.0 or later.
 
+Please note that versions >= 3.0.0 of this plugin only support Shopware versions >= 6.4. If you are on a lower Shopware version please use version 2.
+
+For Shopware 5 support please see our [Shopware 5 repository](https://github.com/Adyen/adyen-shopware5).
+
 We may be unable to provide support if you are not using the default Shopware checkout. We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
 
 * Keep track of the custom code added to your integration.
