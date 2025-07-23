@@ -47,7 +47,7 @@ To use manual capture, you first need to enable it in your Shopware back end:
 2. Next to **Adyen Payment plugin**, select "...".
 3. Select **Config** and enable **Manual Capture**.
 
-This configuration doesn't affect open invoice payment methods.
+> This configuration doesn't affect open invoice payment methods.
 
 If you set up manual capture, you need to explicitly request a capture for each order to complete the transaction.
 
