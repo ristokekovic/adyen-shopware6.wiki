@@ -35,7 +35,7 @@ To change when orders expire, contact the [Support Team](https://ca-test.adyen.c
 
 # Capture an order
 
-You can capture orders [automatically](https://docs.adyen.com/online-payments/capture#automatic-capture) or [manually](https://docs.adyen.com/online-payments/capture#manual-capture) in Shopware. The default capture mode in the Shopware 6 plugin is automatic for all payment methods with the exception of open invoice payments.
+You can capture orders [automatically](https://github.com/ristokekovic/adyen-shopware6/wiki/Manage-orders#automatic-capture-for-open-invoice-payment-methods) or [manually](https://github.com/ristokekovic/adyen-shopware6/wiki/Manage-orders#manual-capture) in Shopware. The default capture mode in the Shopware 6 plugin is automatic for all payment methods with the exception of open invoice payments.
 
 Before you set up capture in your Shopware back end, you have to [set up capture delay in your Customer Area](https://docs.adyen.com/online-payments/capture#capture-delay).
 
