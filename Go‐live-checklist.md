@@ -1,10 +1,10 @@
 The setup from your test environment is not copied over to your live environment, so you need to configure live settings for:
 
-* [Account](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#account)
-* [Finance](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#finance)
-* [Risk and compliance](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#risk)
-* [API communication](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#api-communication)
-* [Webhooks](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#webhooks)
+* [Account](https://github.com/ristokekovic/adyen-shopware6/wiki/Go‐live-checklist#account)
+* [Finance](https://github.com/ristokekovic/adyen-shopware6/wiki/Go‐live-checklist#finance)
+* [Risk and compliance](https://github.com/ristokekovic/adyen-shopware6/wiki/Go‐live-checklist#risk-and-compliance)
+* [API communication](https://github.com/ristokekovic/adyen-shopware6/wiki/Go‐live-checklist#api-communication)
+* [Webhooks](https://github.com/ristokekovic/adyen-shopware6/wiki/Go‐live-checklist#webhooks)
 
 After you have configured your [live Customer Area](https://ca-live.adyen.com/) and the Shopware back end, [test your integration by making real payments](https://docs.adyen.com/plugins/shopware-6/go-live-checklist/#end-to-end-testing).
 
