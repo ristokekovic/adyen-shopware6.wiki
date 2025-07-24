@@ -43,50 +43,25 @@ You can request payment methods to be added to your merchant account in your [te
 
 | Payment method                              | Countries/regions | Available        |
 |---------------------------------------------|-------------------|------------------|
-| 7-Eleven (Malaysia)                         | MY                | ❌               |
-| Alfamart (Indonesian convenience stores)    | ID                | ❌               |
-| Boleto                                      | BR                | ❌               |
-| ePay                                        | MY                | ❌               |
-| Indomaret (Indonesian convenience stores)   | ID                | ❌               |
-| Indonesian bank transfer                    | ID                | ❌               |
-| Japanese convenience stores                 | JP                | ❌               |
 | Multibanco                                  | PT                | ✅               |
-| OXXO                                        | MX                | ❌               |
-| Pay-easy / Japanese ATM                     | JP                | ❌               |
-| Paysbuy (Tesco Lotus)                       | TH                | ❌               |
-| Philippines convenience stores              | PH                | ❌               |
-| Philippines Over the counter bank & ATM     | PH                | ❌               |
 
 ## Direct Debit
 
 | Payment method         | Countries/regions | Available        |
 |------------------------|-------------------|------------------|
-| ACH Direct Debit       | US                | ❌               |
-| BACS Direct Debit      | GB                | ❌               |
 | SEPA Direct Debit      | Eurozone          | ✅               |
 
 ## Online banking
 
 | Payment method                         | Countries/regions             | Available        |
 |----------------------------------------|-------------------------------|------------------|
-| Bizum                                  | ES                            | ❌               |
 | BLIK                                   | PL                            | ✅               |
 | EPS                                    | AT                            | ✅               |
 | iDEAL                                  | NL                            | ✅               |
-| Interac Online                         | CA                            | ❌               |
-| Japanese online banking                | JP                            | ❌               |
-| Online banking India                   | IN                            | ❌               |
-| Korean online banking                  | KR                            | ❌               |
-| Malaysian online banking               | MY                            | ❌               |
 | MB WAY                                 | PT                            | ✅               |
-| Pay by Bank (Europe)                   | DE, GB                        | ❌               |
-| Philippines online banking             | PH                            | ❌               |
-| Pix                                    | BR                            | ❌               |
 | Polish online banking                  | PL                            | ✅               |
 | Klarna - Pay now                       | AT, BE, CH, DE, ES, GB, IT, NL, PL, SE | ✅       |
-| Thai online banking                    | TH                            | ❌               |
 | Trustly                                | DK, FI, NO, SE, and more¹     | ✅               |
-| Vietnamese online banking through MoMo ATM | VN                       | ❌               |
 
 ¹ *Trustly is supported in more European countries/regions. Contact Support Team for more information.*
 
@@ -103,7 +78,6 @@ You can request payment methods to be added to your merchant account in your [te
 | Klarna - Pay over time     | AT, AU, CH, DE, DK, FI, GB, NO, SE, US | ✅       |
 | PayBright                 | CA                               | ✅               |
 | RatePay                   | AT, CH, DE, NL                   | ✅               |
-| Zip                        | AU                               | ❌               |
 
 ## Prepaid and gift cards
 
@@ -116,31 +90,15 @@ You can request payment methods to be added to your merchant account in your [te
 
 | Payment method                            | Countries/regions              | Available        |
 |-------------------------------------------|--------------------------------|------------------|
-| African eWallets and eBanking             | GH, KE, TZ, UG                 | ❌               |
 | Alipay                                    | CN                             | ✅               |
 | Alipay HK                                 | HK                             | ✅               |
 | Apple Pay                                 | International                  | ✅               |
 | Bancontact mobile                         | BE                             | ✅               |
-| DANA                                      | ID                             | ❌               |
-| Doku wallet                               | ID                             | ❌               |
-| GCash                                     | PH                             | ❌               |
-| GrabPay                                   | MY, PH, SG                     | ❌               |
 | Google Pay                                | International                  | ✅               |
-| KakaoPay                                  | KR                             | ❌               |
-| Masterpass                                | International                  | ❌               |
 | MobilePay                                 | DK, FI                         | ✅               |
-| MOLPay                                    | International                  | ❌               |
-| MoMo Wallet                               | VN                             | ❌               |
-| PayCo                                     | KR                             | ❌               |
-| PayMaya                                   | PH                             | ❌               |
-| Paytm                                     | IN                             | ❌               |
 | PayPal                                    | International                  | ✅               |
 | Swish                                     | SE                             | ✅               |
-| Samsung Pay                               | International                  | ❌               |
 | Twint                                     | CH                             | ✅               |
-| Venmo                                     | US                             | ❌               |
 | Vipps                                     | NO                             | ✅               |
-| Visa Click to Pay                         | AU, BR, FR, GB, HK, IE, PL, SG, SP | ❌         |
-| Wallets India                             | IN                             | ❌               |
 | WeChatPay                                 | CN                             | ✅               |
 
