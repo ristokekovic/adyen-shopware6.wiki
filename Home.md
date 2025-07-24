@@ -234,6 +234,21 @@ To configure donations using Giving:
 4. In the [Customer Area](https://ca-test.adyen.com/), go to **Developers > *Additional data**
 5. In the **Card** section, select **Variant**.
 
+# Customer data sent from the integration
+The integration sends the following Shopware 6 customer data to the Adyen API:
+
+* ID
+* First name
+* Last name
+* Email
+* Telephone number
+* Birthday
+* Billing address
+* Shipping address
+* Checkout locale
+* IP address
+* Order items
+
 # Help
 
 We are happy to help and answer any of your questions as quickly as possible, therefore please follow the channels of communication below! :)
