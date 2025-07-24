@@ -233,3 +233,12 @@ To configure donations using Giving:
 
 4. In the [Customer Area](https://ca-test.adyen.com/), go to **Developers > *Additional data**
 5. In the **Card** section, select **Variant**.
+
+# Help
+
+We are happy to help and answer any of your questions as quickly as possible, therefore please follow the channels of communication below! :)
+
+If you have encountered issue with Adyen plugin for Shopware 6, you can either:
+
+[Create a GitHub issue](https://github.com/Adyen/adyen-shopware6/issues/new/choose) for a bug or feature request.
+Contact [Adyen Support team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) - log into your Adyen Customer Area and raise a ticket: through the Test (https://ca-test.adyen.com/) or Live (https://ca-live.adyen.com/) environments and provide your plugin version and other relevant information, for example screenshots or logs.
