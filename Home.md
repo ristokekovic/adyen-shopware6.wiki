@@ -28,6 +28,41 @@ We provide three levels of support for major versions of the plugin:
 
 > When the level 3 support period has ended, security updates will no longer be provided and Adyen support ends. You should [upgrade to a later version](https://docs.adyen.com/plugins/shopware-6/upgrade) or consider the plugin your own custom integration.
 
+# Supported features
+
+| Feature | Support |
+-- | --
+Cards Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
+LPM Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
+[Pay by link](https://docs.adyen.com/unified-commerce/pay-by-link)  | No
+[POS Integration](https://docs.adyen.com/point-of-sale) | No
+Express checkout | Yes
+Adyen Giving | Yes
+[Gift Cards](https://docs.adyen.com/payment-methods/gift-cards)  | Yes
+|[**Tokenization**](https://docs.adyen.com/online-payments/tokenization)|  
+Tokenize card details for one-off | Yes
+Tokenize local payment methods for one-off | No
+Subscriptions | No
+Card Installments | No
+| **Authorization** |
+[Sending level 2/3 data](https://docs.adyen.com/payment-methods/cards/send-additional-data-for-cards) | Yes
+[3D Secure 1](https://docs.adyen.com/online-payments/3d-secure) | Yes
+[3D Secure 2.0](https://docs.adyen.com/online-payments/3d-secure#authentication-flows) | Yes
+Order Status updated when in manual review | Yes
+Show [risk score](https://docs.adyen.com/risk-management#risk-rules) in order payment information | No
+**Payment & order management** || 
+[Cancel](https://docs.adyen.com/online-payments/cancel) | Yes
+[Full capture](https://docs.adyen.com/online-payments/capture) | Yes
+[Partial capture](https://docs.adyen.com/online-payments/capture#partial-capture) | No
+[Auto capture](https://docs.adyen.com/online-payments/capture#automatic-capture) | Yes
+[Manual capture](https://docs.adyen.com/online-payments/capture#manual-capture) | Yes
+[Full Refunds](https://docs.adyen.com/online-payments/refund) | Yes
+[Partial Refunds](https://docs.adyen.com/online-payments/refund) | Yes
+Refunds Available from the Customer Area only | No
+| **Other/Additional** |
+[MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto) | No
+Include open invoice data into request | Yes
+
 # Multistore support
 
 Merchants can have more sales channels for one shop in Shopware 6, and the integration supports multiple channels in Shopware 6.
@@ -257,3 +292,34 @@ If you have encountered issue with Adyen plugin for Shopware 6, you can either:
 
 * [Create a GitHub issue](https://github.com/Adyen/adyen-shopware6/issues/new/choose) for a bug or feature request.
 * Contact [Adyen Support team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) - log into your Adyen Customer Area and raise a ticket: through the Test (https://ca-test.adyen.com/) or Live (https://ca-live.adyen.com/) environments and provide your plugin version and other relevant information, for example screenshots or logs.
+Feature	Support
+Cards Integration	[Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works)
+LPM Integration	[Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works)
+[Pay by link](https://docs.adyen.com/unified-commerce/pay-by-link)	Yes
+[POS Integration](https://docs.adyen.com/point-of-sale)	No
+Express checkout	Yes
+Adyen Giving	Yes
+[Gift Cards](https://docs.adyen.com/payment-methods/gift-cards)	HPP
+[Tokenization](https://docs.adyen.com/online-payments/tokenization)	
+Tokenize card details for one-off	Yes
+Tokenize local payment methods for one-off	Yes
+Subscriptions	Yes
+Card Installments	Yes
+Authorization	
+[Sending level 2/3 data](https://docs.adyen.com/payment-methods/cards/send-additional-data-for-cards)	Yes
+[3D Secure 1](https://docs.adyen.com/online-payments/3d-secure)	No
+[3D Secure 2.0](https://docs.adyen.com/online-payments/3d-secure#authentication-flows)	Yes
+Order Status updated when in manual review	Yes
+Show[ risk score](https://docs.adyen.com/risk-management#risk-rules) in order payment information	Yes
+Payment & order management	
+[Cancel](https://docs.adyen.com/online-payments/cancel)	Yes
+[Full capture](https://docs.adyen.com/online-payments/capture)	Yes
+[Partial capture](https://docs.adyen.com/online-payments/capture#partial-capture)	Yes
+[Auto capture](https://docs.adyen.com/online-payments/capture#automatic-capture)	Yes
+[Manual capture](https://docs.adyen.com/online-payments/capture#manual-capture)	Yes
+[Full Refunds](https://docs.adyen.com/online-payments/refund)	Yes
+[Partial Refunds](https://docs.adyen.com/online-payments/refund)	Yes
+Refunds Available from the Customer Area only	No
+Other/Additional	
+[MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto)	No
+Include open invoice data into request	Yes
