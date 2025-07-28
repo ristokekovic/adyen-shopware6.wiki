@@ -74,7 +74,7 @@ For open invoice payments you can request a capture for an order after shipment.
 If you need to refund an order, you can do this in:
 
 * [the Adyen Customer Area](https://docs.adyen.com/account/manage-payments#refund-a-payment). When refunding in your [Customer Area](https://ca-test.adyen.com/), you can issue both full and partial refunds.
-* [the Shopware back end](https://docs.adyen.com/plugins/shopware-6/manage-orders-in-shopware/#refund-shopware). This is supported in plugin version 3.1.0 and later, or 2.2.0 and later. When refunding in the Shopware back end, you can currently only make full refunds. Partial refunds will be supported in a future version of the plugin.
+* [the Shopware back end](https://docs.adyen.com/plugins/shopware-6/manage-orders-in-shopware/#refund-shopware). This is supported in plugin version 3.1.0 and later, or 2.2.0 and later. When refunding in the Shopware back end, you can make both full and partial refunds.
 
 When your refund request has been processed, you see the [outcome of the refund request](https://docs.adyen.com/plugins/shopware-6/manage-orders-in-shopware/#refund-outcome) in the Shopware back end.
 
