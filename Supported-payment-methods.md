@@ -59,8 +59,10 @@ You can request payment methods to be added to your merchant account in your [te
 | EPS                                    | AT                            | ✅               |
 | iDEAL                                  | NL                            | ✅               |
 | MB WAY                                 | PT                            | ✅               |
-| Polish online banking                  | PL                            | ✅               |
+| Online banking Poland                  | PL                            | ✅               |
+| Online banking Finland                 | FI                            | ✅               |
 | Klarna - Pay now                       | AT, BE, CH, DE, ES, GB, IT, NL, PL, SE | ✅       |
+| Klarna - Debit Risk                    | AT, BE, CH, DE, ES, GB, IT, NL, PL, SE | ✅       |
 | Trustly                                | DK, FI, NO, SE, and more¹     | ✅               |
 
 ¹ *Trustly is supported in more European countries/regions. Contact Support Team for more information.*
