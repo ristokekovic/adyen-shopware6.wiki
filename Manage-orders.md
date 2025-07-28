@@ -15,8 +15,7 @@ You can find the statuses of your payments in Shopware orders overview.
 | -------- | ------- |
 | open | The default state for new orders, it means no webhook was received. |
 | in progress | The payment transaction is still in progress. |
-| paid | The payment transaction is still in progress. |
-| in progress | The payment was successful. |
+| paid | The payment was successful. |
 | failed | The payment authorization or capture failed or the payment expired or was canceled. |
 | refunded | The payment has been refunded. |
 
