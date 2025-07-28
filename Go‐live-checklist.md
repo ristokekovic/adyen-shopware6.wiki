@@ -74,7 +74,7 @@ When using our Shopware 6 plugin, you need to assess your PCI DSS compliance acc
 * [Set up webhooks](https://docs.adyen.com/plugins/shopware-6#set-up-webhooks) in your [live Customer Area](https://ca-live.adyen.com/), and in the [Shopware back end](https://docs.adyen.com/plugins/shopware-6#set-up-shopware).
 * Check that you are receiving all [webhook event types](https://docs.adyen.com/development-resources/webhooks/webhook-types#event-codes) needed for your integration.
 * To [prevent webhook events being queued](https://docs.adyen.com/development-resources/webhooks/troubleshoot#retry-queue), make sure that you [accept all webhook events](https://docs.adyen.com/development-resources/webhooks#accept-webhooks).
-* The plugin has a that handles the webhook event. To test that this is working correctly:
+* The plugin has a logic that handles the webhook event. To test that this is working correctly:
 
 1. In your [Customer Area](https://ca-live.adyen.com/), go to **Developers > Webhooks**.
 2. Next to **Standard Webhook**, select the edit webhook icon .
