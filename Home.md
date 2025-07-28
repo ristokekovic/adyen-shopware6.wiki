@@ -23,8 +23,9 @@ We provide three levels of support for major versions of the plugin:
 | Major version | Release date | Level 1 support until | Level 2 support until | Level 3 support until |
 | -------- | ------- | ------- | ------- | ------- |
 | **V2** | March 2021 | March 2022 | October 2022 | March 2023 |
-| **V3** | June 2021 | Schedule not yet available | | |
-| **V$** | In development | 12 months after release | 18 months after release | 24 months after release |
+| **V3** | June 2021 | June 2022 | December 2022 | June 2023 |
+| **V4** | July 2024 | July 2025 | January 2026 | July 2025 |
+| **V5** | May 2025 | May 2026 | November 2026 | May 2027 |
 
 > When the level 3 support period has ended, security updates will no longer be provided and Adyen support ends. You should [upgrade to a later version](https://docs.adyen.com/plugins/shopware-6/upgrade) or consider the plugin your own custom integration.
 
