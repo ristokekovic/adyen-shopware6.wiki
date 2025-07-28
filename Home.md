@@ -33,8 +33,8 @@ We provide three levels of support for major versions of the plugin:
 
 | Feature | Support |
 -- | --
-Cards Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
-LPM Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
+Cards Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/build-your-integration/sessions-flow/?platform=Web&integration=Components&version=6.18.1) |
+LPM Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/build-your-integration/sessions-flow/?platform=Web&integration=Components&version=6.18.1) |
 [Pay by link](https://docs.adyen.com/unified-commerce/pay-by-link)  | No
 [POS Integration](https://docs.adyen.com/point-of-sale) | No
 Express checkout | Yes
@@ -61,7 +61,7 @@ Show [risk score](https://docs.adyen.com/risk-management#risk-rules) in order 
 [Partial Refunds](https://docs.adyen.com/online-payments/refund) | Yes
 Refunds Available from the Customer Area only | No
 | **Other/Additional** |
-[MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto) | No
+[MOTO (mail order, telephone order)](https://docs.adyen.com/point-of-sale/mail-and-telephone-order-moto) | No
 Include open invoice data into request | Yes
 
 # Multistore support
